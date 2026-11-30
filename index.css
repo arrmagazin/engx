@@ -49,7 +49,8 @@
 
 @theme {
   /* San Francisco where the system has it (Apple devices), Inter — its closest open cut — elsewhere. */
-  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-mono: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
 
   /* The small step is 13px: no text on the site is smaller. */
@@ -62,9 +63,7 @@
 
   /* Surfaces rest flat; only what floats casts a shadow (`shadow-overlay`): soft, wide and faint. */
   --shadow-overlay:
-    0 0 0 1px oklch(0% 0 0 / 0.04),
-    0 4px 12px oklch(0% 0 0 / 0.06),
-    0 24px 48px -12px oklch(0% 0 0 / 0.16);
+    0 0 0 1px oklch(0% 0 0 / 0.04), 0 4px 12px oklch(0% 0 0 / 0.06), 0 24px 48px -12px oklch(0% 0 0 / 0.16);
 
   --shadow-2xs: 0 0 #0000;
   --shadow-xs: 0 0 #0000;

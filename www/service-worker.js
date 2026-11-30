@@ -87,6 +87,6 @@ self.addEventListener("fetch", (event) => {
       .catch((error) => {
         console.error("Error in fetch:", error);
         return offlineResponse(request);
-      }),
+      })
   );
 });
