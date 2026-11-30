@@ -68,6 +68,8 @@ tags: [lowercase, kebab-or-single-word, tags]
 - Prefer standard English; no fancy or rare words, no idioms.
 - The content is markdown. The checkers are TypeScript on the Node standard library, run by `bun`, and stay that way — no dependencies to install.
 - Anything asserted in the book should be checkable. Prefer a claim a reader could falsify over one that merely sounds right.
+- Editing a doc → write for a newcomer: a one-line "what it is" before the expert detail, each acronym expanded at first use, a "Use it when" line on each service compared; never simplify by deleting facts → the book is both a reference and interview prep.
+- Framework page (`docs/07-frontend/*`, `docs/08-backend/*`) → the current release only: no "Upgrading from X" section, no legacy APIs (e.g. Next.js Pages Router); link the official upgrade guide under References; very short code samples, a few mermaid diagrams → the user cut an upgrade section by hand.
 
 ## Glossary conventions
 
