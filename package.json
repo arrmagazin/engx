@@ -62,13 +62,14 @@
     ]
   },
   "devDependencies": {
+    "@biomejs/biome": "^2.6.9",
     "@tailwindcss/cli": "^4.3.5",
     "arrmatura": "file://../../libs/arrmatura",
     "arrmatura-books": "file://../../libs/arrmatura-books",
     "arrmatura-markdown": "file://../../libs/arrmatura-markdown",
+    "arrmatura-support": "file://../../libs/arrmatura-support",
     "arrmatura-web": "file://../../libs/arrmatura-web",
     "daisyui": "^5.7.50",
-    "arrmatura-support": "file://../../libs/arrmatura-support",
     "tailwindcss": "^4.3.3",
     "ultimus": "file://../../libs/ultimus"
   }
