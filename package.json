@@ -66,6 +66,7 @@
     "@tailwindcss/cli": "^4.3.5",
     "arrmatura": "file://../../libs/arrmatura",
     "arrmatura-books": "file://../../libs/arrmatura-books",
+    "arrmatura-configs": "file://../../libs/arrmatura-configs",
     "arrmatura-markdown": "file://../../libs/arrmatura-markdown",
     "arrmatura-support": "file://../../libs/arrmatura-support",
     "arrmatura-web": "file://../../libs/arrmatura-web",
