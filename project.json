@@ -1,9 +1,3 @@
 {
-  "id": "engx",
-  "name": "engx",
-  "description": "Introduction to Software Engineering",
-  "status": "hold",
-  "domain": "edu",
-  "symbol": "⚙️",
-  "repoUrl": "https://github.com/arrmagazin/engx"
+  "id": "engx"
 }
