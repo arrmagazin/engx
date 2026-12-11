@@ -62,7 +62,7 @@
     ]
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.10",
     "@tailwindcss/cli": "^4.3.5",
     "arrmatura": "file://../../libs/arrmatura",
     "arrmatura-books": "file://../../libs/arrmatura-books",
