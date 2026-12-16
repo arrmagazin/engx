@@ -6,6 +6,7 @@
 @source not "../../libs/arrmatura-web/{gallery,**/*.demo.xml,**/*.e2e.ts}";
 @source "../../libs/arrmatura-books/cml/**/*.xml";
 @source "../../libs/arrmatura-markdown/cml/**/*.xml";
+@source "../../libs/vibetron/cml/**/*.xml";
 @source "./www/index.html";
 
 @plugin "daisyui" {

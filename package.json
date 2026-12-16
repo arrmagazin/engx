@@ -36,8 +36,9 @@
     "start:serve": "arrmatura-web serve --hot",
     "start:css": "npm run build:css -- --watch",
     "start:index": "npm run build:index -- --watch",
+    "start:vibe": "vibetron --dir ../../libs/arrmatura-books",
     "start:open": "npx --yes wait-on http://localhost:${PORT:-8092} && open http://localhost:${PORT:-8092}/",
-    "stop": "lsof -t -sTCP:LISTEN -i tcp:${PORT:-8092} | xargs -r kill -9",
+    "stop": "lsof -t -sTCP:LISTEN -i tcp:${PORT:-8092},$(jq .vibePort project.json) | xargs -r kill -9",
     "check": "npx --yes npm-run-all --continue-on-error check:*",
     "check:frontmatter": "git ls-files 'docs/*.md' | xargs bun ../../libs/arrmatura-books/scripts/check-okf-frontmatter.ts",
     "check:glossary": "git ls-files 'docs/*.md' | xargs bun ../../libs/arrmatura-books/scripts/check-glossary.ts",
@@ -71,6 +72,7 @@
     "arrmatura-web": "file://../../libs/arrmatura-web",
     "daisyui": "^5.7.50",
     "tailwindcss": "^4.3.3",
-    "ultimus": "file://../../libs/ultimus"
+    "ultimus": "file://../../libs/ultimus",
+    "vibetron": "file://../../libs/vibetron"
   }
 }

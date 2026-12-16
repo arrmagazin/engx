@@ -1,6 +1,8 @@
+import { launchVibeDevToolsClientApp } from "vibetron/client";
 import { launchBook } from "../../libs/arrmatura-books";
 import components from "./index.xml";
 import pkg from "./package.json";
+import project from "./project.json";
 import glossary from "./www/glossary.json";
 
 const { author, copyright, description, displayName, keywords, name } = pkg;
@@ -20,3 +22,6 @@ const book = {
 };
 
 launchBook({ app, book, glossary, components });
+
+// Beside the book, not in it: the hot reload relaunches the book and keeps the vibe DevTools. Inert off localhost.
+launchVibeDevToolsClientApp({ port: project.vibePort });
