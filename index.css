@@ -3,7 +3,7 @@
 @import "tailwindcss";
 
 @source "../../libs/arrmatura-web/modules/**/*.xml";
-@source not "../../libs/arrmatura-web/{gallery,**/*.demo.xml,**/*.e2e.ts}";
+@source not "../../libs/arrmatura-web/{**/*.demo.xml,**/*.e2e.ts}";
 @source "../../libs/arrmatura-books/cml/**/*.xml";
 @source "../../libs/arrmatura-markdown/cml/**/*.xml";
 @source "../../libs/vibetron/cml/**/*.xml";
