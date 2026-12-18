@@ -41,6 +41,7 @@
     "stop": "lsof -t -sTCP:LISTEN -i tcp:${PORT:-8092},$(jq .vibePort project.json) | xargs -r kill -9",
     "check": "npx --yes npm-run-all --continue-on-error check:*",
     "check:frontmatter": "find docs -name '*.md' | sort | xargs arrmatura-books check-okf-frontmatter",
+    "check:imports": "arrmatura-support check-imports",
     "check:glossary": "find docs -name '*.md' | sort | xargs arrmatura-books check-glossary",
     "check:links": "find docs -name '*.md' | sort | xargs arrmatura-books check-links",
     "check:diagrams": "find docs -name '*.md' -print0 | sort -z | xargs -0 arrmatura-markdown check-diagrams",
@@ -53,7 +54,7 @@
     "build:css": "tailwindcss -i index.css -o www/dist/index.css",
     "book": "bun ../../libs/arrmatura-books/book/build.ts",
     "check:deps": "arrmatura-support check-deps",
-    "gates": "npm run check:deps && npm run check",
+    "gates": "npm run check:imports && npm run check:deps && npm run check",
     "predeploy": "npm run build",
     "deploy": "firebase deploy --only hosting -P parlang"
   },

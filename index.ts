@@ -1,5 +1,5 @@
+import { launchBook } from "arrmatura-books";
 import { launchVibeDevToolsClientApp } from "vibetron/client";
-import { launchBook } from "../../libs/arrmatura-books";
 import components from "./index.xml";
 import pkg from "./package.json";
 import project from "./project.json";
