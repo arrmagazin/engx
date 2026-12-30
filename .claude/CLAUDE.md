@@ -11,7 +11,7 @@ A personal engineering knowledge base written as markdown, organized as a number
 
 ## Checkers
 
-`npm run check` runs all four over every `docs/*.md`, each even if an earlier one fails; `npm run gates` runs `check:deps`, then `check`. Run one alone with `npm run check:frontmatter` / `check:glossary` / `check:links` / `check:diagrams`.
+`npm run check` runs all four over every `docs/*.md` and `check:shared`, each even if an earlier one fails; `npm run gates` is the same. Run one alone with `npm run check:frontmatter` / `check:glossary` / `check:links` / `check:diagrams`.
 
 - `check-okf-frontmatter.ts` — the frontmatter convention below.
 - `check-glossary.ts` — the glossary convention below.
