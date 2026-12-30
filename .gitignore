@@ -10,3 +10,5 @@ www/index.json
 www/glossary.json
 www/docs
 www/sitemap.xml
+.env*
+!.env.example
