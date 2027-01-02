@@ -32,14 +32,14 @@ Common ground
 </Panel>
 ```
 
-System (Game)
+System
 : a mental *concept* of a whole as a close *interaction* between *parts*(parties) within *boundaries*, where each plays its stable *role* — thus, the whole shows *predictable* behavior none of its parts has alone
 
     > such as software, a machine, a `Team`, an organization
     >
     > parts that have an *identity* are entities; the rest are items
 
-Environment (Context)
+Context
 : Everything outside a `System`'s *boundaries* that affects it or is affected by it
 
     > such as other systems, people, hardware, markets, laws, time, place, weather
